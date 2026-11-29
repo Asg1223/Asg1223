@@ -12,12 +12,6 @@
   <img src="https://github-readme-stats.vercel.app/api?username=Asg1223&show_icons=true&theme=tokyonight" alt="Asg1223's GitHub stats" height="250" />
 </p>
 
-##  Streak Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Asg1223&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
 ##  Activity Graph
 
 <p align="center">
