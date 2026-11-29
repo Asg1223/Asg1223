@@ -9,8 +9,7 @@
 ##  GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Asg1223&show_icons=true&theme=tokyonight" alt="Asg1223's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asg1223&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Asg1223&show_icons=true&theme=tokyonight" alt="Asg1223's GitHub stats" height="250" />
 </p>
 
 ##  Streak Stats
