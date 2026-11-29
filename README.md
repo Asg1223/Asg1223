@@ -28,12 +28,12 @@
   </picture>
 </p>
 
-##  Activity & PR Metrics
+##  Activity Overview
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg" />
-    <img alt="GitHub Metrics" src="./github-metrics-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./activity-overview-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./activity-overview-light.svg" />
+    <img alt="Activity Overview" src="./activity-overview-light.svg" />
   </picture>
 </p>
