@@ -20,7 +20,7 @@
 - **Affiliation:** 千葉工業大学 情報変革科学部 高度応用情報科学科
 - **Interests:**
   - **Embedded & IoT / Robotics:** マイコン制御、回路・基板設計（KiCad）、ロボット開発
-  - **Cybersecurity:** CTF（Reversing / Crypto / Forensics / OSINT）、ハードウェアセキュリティ・TEE
+  - **Cybersecurity:** CTF（Reversing / Crypto / Forensics / OSINT）、ハードウェアセキュリティ・TEE、Malware Analysis 
   - **Competitive Programming:** アルゴリズム・データ構造（AtCoder）
 - **Activities:** ロボカップジュニア（RoboCupJunior）チームのメンター
 
@@ -33,7 +33,7 @@
 - **Affiliation:** Department of Advanced Applied Computer Science, Faculty of Information Transformation Science, Chiba Institute of Technology
 - **Interests:**
   - **Embedded & IoT / Robotics:** Microcontroller programming, circuit & PCB design (KiCad), and robotics development
-  - **Cybersecurity:** CTF (Reversing / Crypto / Forensics / OSINT), hardware security, and TEE
+  - **Cybersecurity:** CTF (Reversing / Crypto / Forensics / OSINT), hardware security, and TEE　、Malware Analysis 
   - **Competitive Programming:** Algorithms and data structures (AtCoder)
 - **Activities:** Mentor for RoboCupJunior teams
 
