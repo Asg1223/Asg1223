@@ -6,9 +6,7 @@
 
 [![AtCoder](https://img.shields.io/badge/AtCoder-Asg-222222?style=for-the-badge&logo=atcoder&logoColor=white)](https://atcoder.jp/users/Asg)
 [![GitHub](https://img.shields.io/badge/GitHub-Asg1223-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Asg1223)
-
-</div>
-
+[![Kaggle](https://img.shields.io/badge/GitHub-Asg1223-181717?style=for-the-badge&logo=Kaggle&logoColor=white)](https://www.kaggle.com/asg2005)
 ---
 
 ## About Me
