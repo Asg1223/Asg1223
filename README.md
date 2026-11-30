@@ -100,3 +100,8 @@
     <img alt="Activity Overview" src="./activity-overview-light.svg" />
   </picture>
 </p>
+
+---
+## Write up
+
+
