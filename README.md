@@ -1,10 +1,8 @@
 <div align="center">
 
-# Hi, I'm Asg1223 
+# Hi, I'm Asg1223
 
 **Embedded Systems / IoT · Cybersecurity (CTF) · Competitive Programming**
-
-**日本語** | [English](https://github.com/Asg1223/Asg1223/blob/main/README.ja.md)
 
 [![AtCoder](https://img.shields.io/badge/AtCoder-Asg-222222?style=for-the-badge&logo=atcoder&logoColor=white)](https://atcoder.jp/users/Asg)
 [![GitHub](https://img.shields.io/badge/GitHub-Asg1223-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Asg1223)
@@ -13,17 +11,37 @@
 
 ---
 
-##  About Me
+## About Me
 
--  **Affiliation:** 千葉工業大学 情報変革科学部 高度応用情報科学科
--  **Interests:**
+<details open>
+  <summary><b>🇯🇵 日本語</b></summary>
+  <br />
+
+- **Affiliation:** 千葉工業大学 情報変革科学部 高度応用情報科学科
+- **Interests:**
   - **Embedded & IoT / Robotics:** マイコン制御、回路・基板設計（KiCad）、ロボット開発
   - **Cybersecurity:** CTF（Reversing / Crypto / Forensics / OSINT）、ハードウェアセキュリティ・TEE
   - **Competitive Programming:** アルゴリズム・データ構造（AtCoder）
+- **Activities:** ロボカップジュニア（RoboCupJunior）チームのメンター
+
+</details>
+
+<details>
+  <summary><b>🇺🇸 English</b></summary>
+  <br />
+
+- **Affiliation:** Department of Advanced Applied Computer Science, Faculty of Information Transformation Science, Chiba Institute of Technology
+- **Interests:**
+  - **Embedded & IoT / Robotics:** Microcontroller programming, circuit & PCB design (KiCad), and robotics development
+  - **Cybersecurity:** CTF (Reversing / Crypto / Forensics / OSINT), hardware security, and TEE
+  - **Competitive Programming:** Algorithms and data structures (AtCoder)
+- **Activities:** Mentor for RoboCupJunior teams
+
+</details>
 
 ---
 
-##  Tech Stack
+## Tech Stack
 
 ### Languages
 <p>
@@ -54,7 +72,7 @@
 
 ---
 
-##  GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Asg1223&show_icons=true&theme=transparent&hide_border=true" alt="Asg1223's GitHub stats" height="165" />
