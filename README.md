@@ -6,7 +6,10 @@
 
 [![AtCoder](https://img.shields.io/badge/AtCoder-Asg-222222?style=for-the-badge&logo=atcoder&logoColor=white)](https://atcoder.jp/users/Asg)
 [![GitHub](https://img.shields.io/badge/GitHub-Asg1223-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Asg1223)
-[![Kaggle](https://img.shields.io/badge/GitHub-Asg1223-181717?style=for-the-badge&logo=Kaggle&logoColor=white)](https://www.kaggle.com/asg2005)
+[![Kaggle](https://img.shields.io/badge/Kaggle-asg2005-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/asg2005)
+
+</div>
+
 ---
 
 ## About Me
@@ -18,7 +21,7 @@
 - **Affiliation:** 千葉工業大学 情報変革科学部 高度応用情報科学科
 - **Interests:**
   - **Embedded & IoT / Robotics:** マイコン制御、回路・基板設計（KiCad）、ロボット開発
-  - **Cybersecurity:** CTF（Reversing / Crypto / Forensics / OSINT）、ハードウェアセキュリティ・TEE、Malware Analysis 
+  - **Cybersecurity:** CTF（Reversing / Crypto / Forensics / OSINT）、ハードウェアセキュリティ、TEE、Malware Analysis
   - **Competitive Programming:** アルゴリズム・データ構造（AtCoder）
 - **Activities:** ロボカップジュニア（RoboCupJunior）チームのメンター
 
@@ -31,7 +34,7 @@
 - **Affiliation:** Department of Advanced Applied Computer Science, Faculty of Information Transformation Science, Chiba Institute of Technology
 - **Interests:**
   - **Embedded & IoT / Robotics:** Microcontroller programming, circuit & PCB design (KiCad), and robotics development
-  - **Cybersecurity:** CTF (Reversing / Crypto / Forensics / OSINT), hardware security, and TEE　、Malware Analysis 
+  - **Cybersecurity:** CTF (Reversing / Crypto / Forensics / OSINT), hardware security, TEE, and malware analysis
   - **Competitive Programming:** Algorithms and data structures (AtCoder)
 - **Activities:** Mentor for RoboCupJunior teams
 
@@ -43,8 +46,11 @@
 
 ### Languages
 <p>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -100,6 +106,9 @@
 </p>
 
 ---
-## Write up
+
+## Write-ups
+
+<!-- 今後CTFのWrite-upなどを追加するスペース -->
 
 
