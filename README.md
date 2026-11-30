@@ -4,7 +4,7 @@
 
 **Embedded Systems / IoT · Cybersecurity (CTF) · Competitive Programming**
 
-**日本語** | [English](./README.en.md)
+**日本語** | [English](https://github.com/Asg1223/Asg1223/blob/main/README.ja.md)
 
 [![AtCoder](https://img.shields.io/badge/AtCoder-Asg-222222?style=for-the-badge&logo=atcoder&logoColor=white)](https://atcoder.jp/users/Asg)
 [![GitHub](https://img.shields.io/badge/GitHub-Asg1223-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Asg1223)
