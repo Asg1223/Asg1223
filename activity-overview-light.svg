@@ -9,18 +9,18 @@
   <line x1="145" y1="120" x2="295" y2="120" stroke="#d0d7de" stroke-width="2" />
 
   <!-- データ領域（ポリゴン） -->
-  <polygon points="220,120.0 220.70754716981133,120 220,121.41509433962264 145.0,120" fill="rgba(64, 196, 99, 0.25)" stroke="#40c463" stroke-width="2" />
+  <polygon points="220,120.0 220.70093457943926,120 220,121.4018691588785 145.0,120" fill="rgba(64, 196, 99, 0.25)" stroke="#40c463" stroke-width="2" />
 
   <!-- 各軸の強調ライン -->
   <line x1="220" y1="120" x2="220" y2="120.0" stroke="#40c463" stroke-width="3" />
-  <line x1="220" y1="120" x2="220.70754716981133" y2="120" stroke="#40c463" stroke-width="3" />
-  <line x1="220" y1="120" x2="220" y2="121.41509433962264" stroke="#40c463" stroke-width="3" />
+  <line x1="220" y1="120" x2="220.70093457943926" y2="120" stroke="#40c463" stroke-width="3" />
+  <line x1="220" y1="120" x2="220" y2="121.4018691588785" stroke="#40c463" stroke-width="3" />
   <line x1="220" y1="120" x2="145.0" y2="120" stroke="#40c463" stroke-width="3" />
 
   <!-- 各頂点の白抜きドット -->
   <circle cx="220" cy="120.0" r="3.5" fill="#ffffff" stroke="#40c463" stroke-width="2" />
-  <circle cx="220.70754716981133" cy="120" r="3.5" fill="#ffffff" stroke="#40c463" stroke-width="2" />
-  <circle cx="220" cy="121.41509433962264" r="3.5" fill="#ffffff" stroke="#40c463" stroke-width="2" />
+  <circle cx="220.70093457943926" cy="120" r="3.5" fill="#ffffff" stroke="#40c463" stroke-width="2" />
+  <circle cx="220" cy="121.4018691588785" r="3.5" fill="#ffffff" stroke="#40c463" stroke-width="2" />
   <circle cx="145.0" cy="120" r="3.5" fill="#ffffff" stroke="#40c463" stroke-width="2" />
 
   <!-- 上: Code review -->
