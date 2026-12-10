@@ -78,10 +78,6 @@
 
 ## GitHub Stats
 
-<p align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asg1223&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" height="165" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Asg1223&theme=transparent&hide_border=true" alt="GitHub Streak" />
